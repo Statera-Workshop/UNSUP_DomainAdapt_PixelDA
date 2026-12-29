@@ -1,0 +1,17 @@
+{
+ "name": "uab_pixelda",
+ "group": "B11",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "target test accuracy (Crop36-C)",
+ "value": 0.139,
+ "chance": 0.0267,
+ "first10_loss": 3.33858,
+ "last10_loss": 0.52377,
+ "gpu_h": 0.011,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 07:31",
+ "notes": "PixelDA (Bousmalis et al. 2017): generator (residual conv, noise 10 channels) maps source crops to the target style, discriminator target-vs-generated, task classifier on generated (+ source) crops; content-similarity L2 0.1; GAN weight 0.1; source 26716 / target 26716 crops; reference = source-only; 3000 steps; logged loss = classification loss; seed 777"
+}
